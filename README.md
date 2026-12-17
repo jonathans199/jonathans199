@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://jonathansanchez.dev">
-  <img src="./jonathan-sanchez.png" width="1200" alt="Jonathan Sanchez — jonathansanchez.dev" />
+  <img src="./header.png" width="1200" alt="Jonathan Sanchez, engineering leader and former CTO: leading teams, shipping with AI agents. jonathansanchez.dev" />
 </a>
 
 <a href="https://jonathansanchez.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=500&color=7AA2F7&center=true&vCenter=true&width=900&lines=Lead+Senior+Software+Engineer;Software+Architect+%C2%B7+11%2B+years+shipping+at+scale;React+Native+%E2%80%A2+Next.js+%E2%80%A2+Node+%E2%80%A2+Rails;AI+%2F+LLM+%E2%80%A2+RAG+%E2%80%A2+LangChain+%E2%80%A2+Bedrock+%2B+Vertex;Mentor+%E2%80%A2+Community+Builder+%E2%80%A2+Drummer+%F0%9F%A5%81" alt="What I do" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=500&color=5AA9FF&center=true&vCenter=true&width=900&lines=Engineering+Leader+%C2%B7+Former+CTO;Leading+teams+that+ship+with+AI+agents;AI+agents+%E2%80%A2+LangGraph+%E2%80%A2+RAG+%E2%80%A2+MCP;React+Native+%E2%80%A2+Next.js+%E2%80%A2+Node+%E2%80%A2+Rails;Mentor+%E2%80%A2+Community+Builder+%E2%80%A2+Drummer+%F0%9F%A5%81" alt="What I do" />
 </a>
 
 <p>
@@ -22,9 +22,11 @@
 
 ## 👋 About
 
-I'm **Jonathan Sanchez** — a Lead Senior Software Engineer & Software Architect with **11+ years** building scalable software across **e‑commerce, LMS, ERP, B2B, publishing, hospitality, and aviation**. I lead cross‑functional teams, ship to millions of users, and pair business‑aligned engineering with people‑centered leadership — boosting efficiency **30%+** and reducing costs **25%+** along the way.
+I'm **Jonathan Sanchez**, an engineering leader and former CTO and business co‑owner with **two decades** in software, from workforce platforms and e‑commerce to learning, publishing and aviation.
 
-Currently leading **UI & Mobile** engineering at **Cypher Learning**, building the next generation of an LMS platform serving **millions of global users**. Hands‑on **75% IC / 25% lead** across React Native, Next.js, and Ruby on Rails — with deep AWS/GCP cloud experience and a growing AI/LLM practice (RAG, LangChain, Bedrock, Vertex AI).
+Today I lead **a team of 10 across the US, Romania and India** at **CYPHER Learning**, on an AI learning platform with **about 2M monthly users** and **700+ enterprise customers**. I work across the stack (Ruby on Rails, React, React Native) and on **CYPHER Agent**, the platform's AI that builds courses from a company's own content.
+
+I lead teams that ship faster with **AI agents**, and keep the review, testing and guardrails that make it safe.
 
 ---
 
@@ -32,12 +34,12 @@ Currently leading **UI & Mobile** engineering at **Cypher Learning**, building t
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/11%2B-years_shipping-7AA2F7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/45%25-release_cycle_savings-9ECE6A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/60%25-online_sales_lift-E0AF68?style=for-the-badge" />
-<img src="https://img.shields.io/badge/7%2B-mobile_apps_shipped-BB9AF7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/2M-monthly_users-5AA9FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/10-AI_agents_for_a_law_firm-BB9AF7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/45%25%2B-less_release_time_%26_cost-9ECE6A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/%243M-annual_sales_as_CTO-FF7D5C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/60%25-online_sales_growth-E0AF68?style=for-the-badge" />
 <img src="https://img.shields.io/badge/150%2B-engineers_mentored-F7768E?style=for-the-badge" />
-<img src="https://img.shields.io/badge/%245M%2B-platform_valuation-7DCFFF?style=for-the-badge" />
 
 </div>
 
@@ -45,126 +47,102 @@ Currently leading **UI & Mobile** engineering at **Cypher Learning**, building t
 
 ## 🚀 Featured Work
 
-> Live demos, case studies, and tech breakdowns at **[jonathansanchez.dev](https://jonathansanchez.dev)** →
+> Case studies, screenshots and the full archive at **[jonathansanchez.dev](https://jonathansanchez.dev/projects)** →
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Cypher Learning · LMS
+### ⚖️ McCready Law · 10 AI agents
 
-Lead UI & Mobile engineering for an LMS SaaS serving **millions of users worldwide**. Re‑architected the React Native release process — **45%+** savings in engineering time and operational costs.
+A case assistant staff ask in plain English, call transcription and summaries, and eight agents that draft demand letters, lien letters and case reviews, each checked by an attorney.
 
-`React Native` `Next.js` `Rails` `AWS` `Azure`
+`LangGraph` `LangChain` `Claude` `Gemini` `Pinecone` `MCP`
 
-[**View case study →**](https://jonathansanchez.dev)
+[**Read the case →**](https://jonathansanchez.dev/projects/mccready-law-ai-agents)
 
 </td>
+<td width="50%" valign="top">
+
+### 🎓 CYPHER Learning · AI learning platform
+
+Lead a team of 10 across three countries on a platform with about 2M monthly users. Work on CYPHER Agent and across the stack; rebuilt the iOS and Android release process, cutting time and cost per release **45%+**.
+
+`Ruby on Rails` `React` `React Native` `AWS` `Azure`
+
+[**See the experience →**](https://jonathansanchez.dev/experience)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌿 HempTemps · Workforce platform
+
+CTO. Set the platform strategy, built the product, and hired and mentored the team behind it.
+
+`TypeScript` `React` `GraphQL` `MongoDB` `Google Cloud`
+
+[**Read the case →**](https://jonathansanchez.dev/projects/hemptemps-employment-platform)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏐 Varsity Score · Recording & live streaming
+
+iPhone and iPad app that records volleyball with the live score burned into the video, one‑tap live streaming, and a back office for clubs and tournaments.
+
+`React Native` `Swift` `Next.js` `Node.js` `PostgreSQL`
+
+[**Read the case →**](https://jonathansanchez.dev/projects/varsity-score-app)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🛋️ City Furniture · E‑commerce + PIM
 
-Akeneo PIM rollout + Next.js storefront. Cut enrichment time **50%**, lifted online sales **60%**, doubled SKU & attribute counts in 12 months.
+AI Lead Advocate. Led the Akeneo PIM rollout: halved product enrichment time, doubled the catalog, and helped lift online sales **60%**.
 
 `Next.js` `TypeScript` `Node.js` `Akeneo` `AWS`
 
-[**View case study →**](https://jonathansanchez.dev)
+[**See the experience →**](https://jonathansanchez.dev/experience)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 USA AG · PIM + Commerce
+
+Product information management that syncs vendor data, plus headless commerce for agricultural supplies.
+
+`TypeScript` `React` `tRPC` `Shopify Plus` `Rails`
+
+[**Read the case →**](https://jonathansanchez.dev/projects/usaag-pim)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 USA AG · PIM Platform
+### 😴 HushNest · Sleep sounds
 
-Product information management system synchronizing vendor data and mapping product fields for an agricultural supplies marketplace.
-
-`TypeScript` `React` `Tailwind` `tRPC` `Monorepo`
-
-[**View case study →**](https://jonathansanchez.dev)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 USA AG · Commerce
-
-Headless commerce for grow equipment, nutrients, LED lighting & agricultural supplies. Shopify Plus + Rails backend.
-
-`Next.js` `Node.js` `Shopify Plus` `Rails` `React`
-
-[**Visit live →**](https://www.usaag.com/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌿 Hemptemps
-
-Workforce‑management SaaS for the cannabis industry. Cloud‑native, scaled to **$5M+ valuation** as Principal Engineer / CTO.
-
-`TypeScript` `GraphQL` `MongoDB` `GCP Serverless`
-
-[**Visit live →**](https://app.hemptemps.com/)
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 Legacy Research · 7+ mobile apps
-
-Took the company from **zero mobile presence** to a revenue‑generating multi‑app portfolio across iOS & Android.
-
-`React Native` `Cordova` `Node.js` `AWS` `Airship`
-
-[**View case study →**](https://jonathansanchez.dev)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 😴 HushNest
-
-Sleep & focus sound mobile app — calm, ambient, cross‑platform with custom audio processing.
+Sleep and focus sound app: calm, ambient and cross‑platform, with custom audio processing.
 
 `React Native` `Expo` `TypeScript`
 
-[**View case study →**](https://jonathansanchez.dev)
-
-</td>
-<td width="50%" valign="top">
-
-### 🚲 Pedals · iOS marketplace
-
-Buy & sell pre‑owned and refurbished bikes, parts & equipment locally. Live on the App Store.
-
-`React Native` `Node.js` `Firebase`
-
-[**Download on App Store →**](https://apps.apple.com/us/app/pedals-app/id1604093440)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📸 Imagynate
-
-Photo management mobile app featuring geolocation‑based favoriting and personalized album management.
-
-`React Native` `Node.js`
-
-[**View case study →**](https://jonathansanchez.dev)
+[**Read the case →**](https://jonathansanchez.dev/projects/hushnest-sleep-app)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🎯 More on the portfolio
 
-Bundle IQ (Interim CTO) · ICP Miami eCommerce ($500K → $3M) · Carnival Cruise SharePoint (7,000+ employees) · Boca Code instructor projects.
+ICP Miami ($500K → $3M as CTO and co‑owner) · Legacy Research (zero to 7+ mobile apps) · Pedals · Imagynate · Bundle IQ · Carnival Cruise Line.
 
-`Full archive` `Case studies` `Tech writeups`
+`Full archive` `Case studies` `Tech pages`
 
-[**Browse all work →**](https://jonathansanchez.dev)
+[**Browse all work →**](https://jonathansanchez.dev/projects)
 
 </td>
 </tr>
@@ -172,9 +150,9 @@ Bundle IQ (Interim CTO) · ICP Miami eCommerce ($500K → $3M) · Carnival Cruis
 
 ---
 
-## 🤖 AI / LLM
+## 🤖 AI agents
 
-Building production AI features end‑to‑end — retrieval pipelines, agentic workflows, and model‑agnostic abstractions across providers.
+Building production AI end to end: agentic workflows, retrieval pipelines, and model choice per agent with a fallback, always with a human reviewing the output.
 
 <p>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -185,7 +163,7 @@ Building production AI features end‑to‑end — retrieval pipelines, agentic 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
 </p>
 
-`RAG` `LangChain` `OpenAI · GPT‑4o` `Claude 3.5 Sonnet` `Gemini 1.5 / 3` `Vertex AI Agents` `AWS Bedrock` `PgVector` `Pinecone`
+`AI agents` `LangGraph` `LangChain` `RAG` `MCP` `Claude` `Gemini` `OpenAI` `Vertex AI` `AWS Bedrock` `Pinecone` `PgVector`
 
 ---
 
@@ -235,14 +213,26 @@ Building production AI features end‑to‑end — retrieval pipelines, agentic 
 
 ---
 
+## 📜 Certifications
+
+<p>
+<img src="https://img.shields.io/badge/AWS_Certified-Developer_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+`MCSA` `MCP` `CompTIA A+` `CompTIA Network+` `ITIL` `Project Management (FIU)` `Full‑Stack Web Development (Wyncode)`, and what each one covers at **[jonathansanchez.dev/certifications](https://jonathansanchez.dev/certifications)**.
+
+---
+
 ## 🎤 Community & Speaking
 
-- 🎙️ **Founder** — [Syntax Summit](https://jonathansanchez.dev), South Florida SWE meetup
+- 🎙️ **Founder** — [Syntax Summit](https://www.syntaxsummit.com/), South Florida SWE meetup
 - 🤝 **Founder** — DevDive Peer Group, South Florida Tech Hub
-- 🏆 **Hackathon Judge & Co‑organizer** — South Florida Tech Hub
+- 🏆 **Speaker & Hackathon Judge** — Tech Hub South Florida
 - 🎤 **Speaker** — DevCon
 - 🧑‍🤝‍🧑 **Co‑organizer** — FloridaJS
 - 🧑‍🏫 **Senior Instructor** — Boca Code (mentored **150+ engineers** across 12 cohorts; 275% enrollment growth)
+- 🌱 **Director** — [Boca Raton Urban Gardens](https://www.bocagardens.org/), a community gardens nonprofit
 - ⛪ **Volunteer Engineer** — Christ Fellowship · Calvary Chapel
 
 ---
@@ -279,7 +269,7 @@ In‑depth tutorials and engineering writeups — full archive at **[jonathansan
 
 When I'm not shipping code, you can find me:
 
-🥁 Drumming for a **Duran Duran tribute band** &nbsp;·&nbsp; 🏐 Volleyball dad &nbsp;·&nbsp; 🪚 Woodworking &nbsp;·&nbsp; 🐶 Hanging with **Cielo** (my Maltese) &nbsp;·&nbsp; 🍽️ Restaurant co‑owner &nbsp;·&nbsp; 🇧🇷 Learning Portuguese
+🥁 Drumming for a **Duran Duran tribute band** &nbsp;·&nbsp; 🏐 Volleyball dad &nbsp;·&nbsp; 🪚 Woodworking &nbsp;·&nbsp; 🐶 Hanging with **Cielo** (my Maltese) &nbsp;·&nbsp; 🍽️ Former restaurant co‑owner &nbsp;·&nbsp; 🇧🇷 Learning Portuguese
 
 ---
 
@@ -298,5 +288,5 @@ When I'm not shipping code, you can find me:
 </div>
 
 <div align="center">
-<sub>Open to staff‑level engineering, architecture, and fractional CTO conversations. Reach out — I respond fast.</sub>
+<sub>Always up for talking engineering, AI agents or drums. Let's jam. 🥁</sub>
 </div>
